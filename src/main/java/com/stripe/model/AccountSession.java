@@ -273,19 +273,9 @@ public class AccountSession extends ApiResource {
     @SerializedName("tax_settings")
     TaxSettings taxSettings;
 
-    /**
-     * Configuration for the <a
-     * href="https://stripe.com/connect/supported-embedded-components/terminal-hardware-orders/">Terminal
-     * hardware orders</a> embedded component.
-     */
     @SerializedName("terminal_hardware_orders")
     TerminalHardwareOrders terminalHardwareOrders;
 
-    /**
-     * Configuration for the <a
-     * href="https://stripe.com/connect/supported-embedded-components/terminal-hardware-shop/">Terminal
-     * hardware shop</a> embedded component.
-     */
     @SerializedName("terminal_hardware_shop")
     TerminalHardwareShop terminalHardwareShop;
 
